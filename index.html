@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asma-ul-Husna | 99 Names of Allah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <div class="ornament">✦</div>
+      <p class="arabic-heading" lang="ar">أَسْمَاءُ اللَّهِ الْحُسْنَى</p>
+      <h1>THE BEAUTIFUL NAMES OF ALLAH</h1>
+      <p class="subtitle">A journey through the 99 Names</p>
+    </header>
+
+    <section class="name-card" aria-live="polite">
+      <p class="small-label">THE NAME</p>
+      <h2 id="arabicName" class="arabic-name" lang="ar">الرَّحْمَٰنُ</h2>
+      <h3 id="transliteration">Ar-Rahman</h3>
+      <p id="meaning" class="meaning">The Most Compassionate</p>
+      <div class="number"><span id="currentNumber">1</span><span class="slash"> / </span><span>99</span></div>
+      <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+      <p id="reflection" class="reflection">Reflect on this beautiful name.</p>
+    </section>
+
+    <div class="controls">
+      <button id="previousBtn" class="control secondary" type="button">← Previous</button>
+      <button id="playBtn" class="control gold" type="button">▶ Start Slideshow</button>
+      <button id="nextBtn" class="control secondary" type="button">Next →</button>
+    </div>
+
+    <section class="tools">
+      <label for="nameSelect">Jump to a name</label>
+      <select id="nameSelect">
+        <option value="">Choose from 99 names...</option>
+      </select>
+      <button id="randomBtn" class="control small" type="button">✦ Random Name</button>
+    </section>
+
+    <footer>
+      <p>“And to Allah belong the best names, so call upon Him by them.”</p>
+      <span>Qur'an 7:180</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
